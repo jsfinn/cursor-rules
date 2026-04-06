@@ -1,0 +1,12 @@
+# Core
+<<core/general.md>>
+<<core/execution.md>>
+<<core/code-quality.md>>
+<<core/architecture.md>>
+
+# Domains
+<<domains/frontend.md>>
+<<domains/testing.md>>
+
+# Platform
+<<domains/mac-app.md>>

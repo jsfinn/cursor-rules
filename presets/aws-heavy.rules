@@ -1,0 +1,17 @@
+# Core
+<<core/general.md>>
+<<core/execution.md>>
+<<core/code-quality.md>>
+<<core/architecture.md>>
+
+# Domains
+<<domains/backend.md>>
+<<domains/api-design.md>>
+<<domains/testing.md>>
+
+# Cloud
+<<cloud/aws-general.md>>
+<<cloud/serverless.md>>
+<<cloud/data.md>>
+<<cloud/observability.md>>
+<<cloud/cost-optimization.md>>

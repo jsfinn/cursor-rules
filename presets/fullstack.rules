@@ -1,0 +1,11 @@
+# Core
+<<core/general.md>>
+<<core/execution.md>>
+<<core/code-quality.md>>
+<<core/architecture.md>>
+
+# Domains
+<<domains/backend.md>>
+<<domains/frontend.md>>
+<<domains/api-design.md>>
+<<domains/testing.md>>
